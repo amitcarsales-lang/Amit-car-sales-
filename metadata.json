@@ -1,0 +1,6 @@
+{
+  "name": "AMIT CAR SALES",
+  "description": "Smart Information. Better Sales. A complete digital sales assistant for car sales consultants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
